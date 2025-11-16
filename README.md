@@ -1,0 +1,1 @@
+# bit-mascot-sqa-engineer-assement
